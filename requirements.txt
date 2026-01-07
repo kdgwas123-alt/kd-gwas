@@ -1,0 +1,20 @@
+# Requirements for GWAS analysis
+
+# Python packages
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+plinkio  # if using Python for PLINK
+pysam  # for BAM/SAM files if needed
+
+# For R (if using R scripts)
+# r-base
+# r-qqman
+# r-ggplot2
+# etc.
+
+# Note: Install via conda or pip as appropriate
